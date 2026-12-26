@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env*
+source/
+index/
+public/*.json
+public/upstream.txt
+public/source.zip
+public/repository.git/
+next-env.d.ts
+.vercel/

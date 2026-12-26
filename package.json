@@ -1,0 +1,29 @@
+{
+  "name": "promptfolio",
+  "private": true,
+  "scripts": {
+    "build": "node prepare.mjs && npm test && node release.mjs && next build --webpack",
+    "test": "node test.mjs",
+    "dev": "next dev",
+    "start": "next start",
+    "test:pg": "node dbtest.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7",
+    "lucide-react": "^0.577.0",
+    "postgres": "^3.4.7",
+    "tailwindcss": "^4",
+    "@tailwindcss/postcss": "^4",
+    "typescript": "^5",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.3.16"
+  }
+}
